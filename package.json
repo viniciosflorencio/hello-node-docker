@@ -1,0 +1,13 @@
+{
+  "name": "hello-node-docker",
+  "version": "1.0.0",
+  "description": "Hello World em Node.js com Docker e GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
